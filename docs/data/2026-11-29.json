@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Claude Code 2.0 Best Practices",
+    "url": "https://uxplanet.org/claude-code-2-0-best-practices-1029353b3c9a?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet",
+    "description": "This guide outlines essential best practices for leveraging Claude Code 2.0, helping designers and developers maximize AI-assisted coding capabilities. With AI coding tools becoming mainstream, understanding effective usage patterns is critical for productivity.",
+    "read_time": "6 min",
+    "featured": true
+  },
+  {
+    "title": "Yalqen Browser",
+    "url": "https://www.producthunt.com/products/yalqen-browser",
+    "source": "Product Hunt",
+    "description": "An open-source Arc alternative built for developers offers a fresh take on browser design with developer-first features. This launch signals growing demand for specialized browsers that prioritize workflow efficiency over mainstream browser features.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "NOVA",
+    "url": "https://www.producthunt.com/products/nova-26",
+    "source": "Product Hunt",
+    "description": "NOVA streamlines the entire development lifecycle from coding through deployment and post-launch monitoring in a unified platform. This end-to-end approach addresses a critical pain point for teams managing fragmented toolchains.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "OpenCrawl",
+    "url": "https://www.producthunt.com/products/opencrawl",
+    "source": "Product Hunt",
+    "description": "OpenCrawl enables multiplayer collaboration for coding agents, allowing teams to orchestrate and coordinate AI-powered development tools. This reflects the emerging category of collaborative AI infrastructure for engineering teams.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Scholar Search by Context.dev",
+    "url": "https://www.producthunt.com/products/context-dev",
+    "source": "Product Hunt",
+    "description": "Scholar Search solves the common research challenge of finding papers based on vague recollection by using fuzzy matching and semantic search. This tool bridges a significant UX gap in academic and professional research workflows.",
+    "read_time": "2 min"
+  },
+  {
+    "title": "RankTheSearch",
+    "url": "https://www.producthunt.com/products/rankthesearch",
+    "source": "Product Hunt",
+    "description": "RankTheSearch helps creators and marketers identify what content their target buyers are actively searching for, then creates platform-optimized content. This data-driven approach to content strategy combines audience research with platform-native creation.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "Using light-dark() without getting caught out",
+    "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+    "source": "CSS-Tricks",
+    "description": "This deep-dive explores the CSS light-dark() function's user preferences and rendering edge cases that designers and developers should account for. Understanding these nuances is essential for implementing robust dark mode implementations that respect user settings.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Pulldog",
+    "url": "https://www.producthunt.com/products/pulldog",
+    "source": "Product Hunt",
+    "description": "Pulldog brings pull request management to mobile, enabling developers to stay on top of code reviews while away from their desks. This mobile-first approach to developer workflows reflects changing expectations around accessibility and flexibility in engineering tools.",
+    "read_time": "3 min"
+  }
+]
