@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Live session on how OpenAI ships to a billion users",
+    "url": "https://bit.ly/side-chr1",
+    "source": "Sidebar",
+    "description": "OpenAI shares their product shipping philosophy and design practices for scaling to massive audiences in a live session with Chromatic. A unique opportunity to learn high-velocity shipping strategies from a team operating at unprecedented scale.",
+    "read_time": "LIVE EVENT",
+    "featured": true
+  },
+  {
+    "title": "Shut up and drive",
+    "url": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A critical examination of how conversational AI in vehicles may be compromising driver safety rather than enhancing it. This thought-provoking piece challenges the rush to integrate chatbots into cars, raising important questions about UX trade-offs between convenience and real-world safety outcomes.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "What working with AI is doing to us",
+    "url": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66",
+    "source": "UX Collective",
+    "description": "A collection of personal essays from designers actively navigating the AI transformation, offering firsthand insights into how AI tools are reshaping design work and mindsets. Essential reading for understanding the psychological and professional impact of AI adoption in the design field.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "How We Design Fintech Apps People Trust",
+    "url": "https://dribbble.com/stories/2026/11/30/fintech-app-design-case-studies",
+    "source": "Dribbble",
+    "description": "Real-world case studies from successful fintech apps (Broex, Fintarget, KEM) revealing design strategies that build user trust and confidence in financial products. Practical lessons for anyone designing in regulated or high-stakes industries where UX directly impacts user adoption.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "How to Turn Brand Positioning Into Visual Identity",
+    "url": "https://dribbble.com/stories/2026/11/30/how-to-turn-brand-positioning-into-visual-identity",
+    "source": "Dribbble",
+    "description": "A practical guide connecting strategic brand positioning to tangible visual design decisions, bridging the gap between marketing strategy and execution. Essential for designers and product leaders seeking to align visual systems with brand promise.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "The AI illusion",
+    "url": "https://voiceinthemachine.com/2026/11/26/the-ai-illusion/",
+    "source": "Voice in the Machine",
+    "description": "Debunks five common misconceptions about AI and defines what genuine progress in AI actually looks like, offering critical perspective amid hype. This reality check is valuable for product teams deciding where to invest in AI capabilities versus generic implementations.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "UI style guides",
+    "url": "https://aresluna.org/ui-style-guides/",
+    "source": "Areslunas",
+    "description": "A comprehensive library cataloging UI style guides and design systems from across the industry, providing a valuable reference resource for establishing or improving your own design documentation. Perfect for benchmarking your team's design system maturity against leading products.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Button Sounds",
+    "url": "https://buttons.joshwcomeau.com/",
+    "source": "Josh W Comeau",
+    "description": "A free, professionally-recorded collection of 50+ UI interaction sounds (clicks, toggles) available via NPM, making audio design more accessible for designers and developers. Addresses an often-overlooked but impactful element of UX that can significantly enhance perceived quality and feedback.",
+    "read_time": "2 min"
+  }
+]
