@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+    "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+    "source": "Smashing Magazine",
+    "description": "Learn a practical, battle-tested approach to cross-browser testing that covers what to test, automation strategies, and real-world lessons teams have learned. This practical guide transforms common testing failures into a reusable checklist for every release.",
+    "read_time": "7 min",
+    "featured": true
+  },
+  {
+    "title": "Do AI models design apps that look native?",
+    "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "An eye-opening study comparing six AI models' ability to generate native-looking app designs reveals significant gaps\u2014most revert to outdated design patterns from years past. This research exposes crucial limitations in AI-assisted design tools and what designers need to watch for.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "We've designed away the disagreement",
+    "url": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A thought-provoking essay on how algorithms and AI assistants eliminate friction and healthy debate, potentially stifling critical thinking and innovation in design. It challenges designers to consider what we lose when our tools prioritize agreement over exploration.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "The art of playing a supporting role",
+    "url": "https://microsoft.design/articles/the-art-of-playing-a-supporting-role/",
+    "source": "Microsoft Design",
+    "description": "Discover how character, motion, and expression create supporting UI elements that keep users oriented and in control without overwhelming the primary interface. This article reveals Microsoft's philosophy on designing subtle yet powerful interactive moments.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Charting media literacy: on color, contrast & how few are 'few-barriers'",
+    "url": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "An insightful exploration of data visualization accessibility that challenges assumptions about what makes charts truly inclusive, with practical focus on color, contrast, and overlooked barriers. Essential reading for designers creating information graphics for diverse audiences.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "Trimming the air above a capital letter",
+    "url": "https://www.carmenansio.com/articles/text-box-trim/",
+    "source": "Carmen Ansio",
+    "description": "An elegant deep-dive into typography's hidden history and CSS's new `text-box` property that finally solves the decades-old problem of invisible leading inherited from metal type. This reveals how legacy constraints still shape modern design tools.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "5 Healthcare App Design Lessons From Oncopath's At-Home Cancer Care System",
+    "url": "https://dribbble.com/stories/2026/11/30/5-healthcare-app-design-lessons-from-oncopaths-at-home-cancer-care-system",
+    "source": "Dribbble",
+    "description": "Real-world design principles from a high-stakes healthcare application show how to balance clinical functionality with patient empowerment and trust. These lessons apply broadly to designing sensitive, life-impacting digital experiences.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Film Industry Software: How We Designed an AI Analytics Platform That Film Studios Actually Use (Cinelytic)",
+    "url": "https://dribbble.com/stories/2026/11/30/film-industry-software-how-we-designed-an-ai-analytics-platform-that-film-studios-actually-use-cinelytic",
+    "source": "Dribbble",
+    "description": "A detailed case study on building enterprise AI software for a niche, sophisticated user base reveals how to navigate domain expertise, complex workflows, and stakeholder expectations. Learn what makes specialized B2B software actually adopted by professionals.",
+    "read_time": "9 min"
+  }
+]
