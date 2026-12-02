@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Real-time first-person UI",
+    "url": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+    "source": "Luke Wroblewski",
+    "description": "Luke W revisits the concept of first-person UI through Tesla's Full Self-Driving interface, exploring how real-time, immersive experiences are reshaping interface design for high-stakes, attention-critical environments. A forward-thinking look at UI patterns that prioritize human perception and reaction time.",
+    "read_time": "7 min",
+    "featured": true
+  },
+  {
+    "title": "Your model is a dependency",
+    "url": "https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html",
+    "source": "Sidebar",
+    "description": "This thought-provoking piece examines the unprecedented risks of treating LLMs as production dependencies\u2014with no source code transparency, versioning control, or guaranteed lifespan. Essential reading for product leaders and engineers shipping AI-powered products who need to understand the technical and operational fragility of this architecture.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Who draws the in-betweens?",
+    "url": "https://uxdesign.cc/who-draws-the-in-betweens-3b61d1957efe",
+    "source": "Sidebar",
+    "description": "A philosophical exploration of authorship and creative control in an AI-augmented design world. This essay challenges designers to think critically about where human decision-making ends and AI influence begins\u2014essential for maintaining design integrity.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "When GenAIs color brew for color deficiency",
+    "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6",
+    "source": "UX Collective - Medium",
+    "description": "An insightful analysis of how generative AI systems are leveraging established color accessibility frameworks like ColorBrewer to serve users with color vision deficiency. This research bridges AI capabilities with inclusive design practices, offering practical learnings for accessible product design.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Bullish on human intelligence",
+    "url": "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html",
+    "source": "Sidebar",
+    "description": "A contrarian take on the perceived obsolescence of human expertise in an AI-first world, backed by the fact that AI labs are still investing billions in top human talent. Challenges the narrative of AI replacing human judgment and design thinking.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "UI SDK",
+    "url": "https://ui-sdk.dev/",
+    "source": "Sidebar",
+    "description": "A new library of composable behaviors designed specifically for AI agents to build and control next-generation interfaces. This represents a significant shift in how designers and developers will architect UIs for autonomous systems and agent-driven interactions.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Phanera",
+    "url": "https://www.producthunt.com/products/phanera",
+    "source": "Product Hunt",
+    "description": "An open-source AI tool that automates usability testing by deploying AI personas to evaluate websites. This democratizes professional UX testing and allows designers to rapidly iterate on user experience without recruiting panels, making iterative design more accessible.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Say it out loud: The answer to one of design's most pressing problems",
+    "url": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb",
+    "source": "UX Collective - Medium",
+    "description": "Examines how automation paradoxes are reshaping modern design challenges and proposes practical solutions for the ironic complexity that emerges when systems become 'too smart.' Directly applicable to designers working with AI-augmented workflows.",
+    "read_time": "8 min"
+  }
+]
