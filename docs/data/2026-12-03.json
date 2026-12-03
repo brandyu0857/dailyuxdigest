@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Declare: a UI language for you and your AI",
+    "url": "https://davidtemkin.github.io/declarelang/",
+    "source": "Sidebar",
+    "description": "A domain-specific language designed to bridge the gap between AI-assisted prototyping and production-ready interfaces, enabling designers to express custom UX logic that AI tools can understand and implement. This could significantly change how designers collaborate with both AI and engineers.",
+    "read_time": "6 min",
+    "featured": true
+  },
+  {
+    "title": "We trust AI now. We just want someone to blame when it's wrong.",
+    "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "This research-backed essay explores the paradox of AI adoption: usage climbs while trust declines, revealing that users primarily want accountability rather than perfect systems. The findings challenge how designers should approach human-in-the-loop AI interfaces and reshape conversations around responsibility in AI products.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "The discipline of deletion",
+    "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
+    "source": "Sidebar",
+    "description": "As AI tools can generate countless interface variations instantly, the real craft of UX design has shifted to intentional reduction and strategic elimination. This provocative piece challenges designers to rethink their role in an era of abundance rather than scarcity.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "Missing trash cans, shifting norms",
+    "url": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "This thoughtful essay examines how design systems age and social norms evolve, using Japan's missing trash cans and cultural shifts as a lens to understand when and why user behavior changes demand design rethinking. It's a subtle reminder that good design must anticipate cultural expiration dates.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "The designer you can't afford to cut",
+    "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "A timely piece examining the hidden value of full-stack designers who must simultaneously diagnose why customers churn and ship fixes under tight deadlines. It makes the business case for why cutting certain design roles can actually cost companies more than keeping them.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Allo: your friendly neighborhood font",
+    "url": "https://allo.joshpuckett.me/",
+    "source": "Sidebar",
+    "description": "A comprehensive open-source variable font family with multiple axes (weights, roundness, optical sizing) and built-in icon support, offering designers maximum flexibility without licensing constraints. This resource democratizes access to high-quality, production-ready typography.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Claude Apps: The NEW Must-Try Claude Feature",
+    "url": "https://uxplanet.org/claude-apps-the-new-must-try-claude-feature-cb3be1fd6ed0?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet - Medium",
+    "description": "Anthropic's new Claude Apps feature is generating significant buzz in the tech industry, potentially reshaping how designers and developers build AI-powered interfaces. This update represents a meaningful shift in AI tooling accessibility for product teams.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Agenti-quette",
+    "url": "https://www.agentiquette.dev/",
+    "source": "Sidebar",
+    "description": "A timely guide to best practices for working effectively with AI agents, addressing the emerging discipline of human-agent collaboration. As agents become production tools, understanding proper workflows and communication patterns is becoming essential knowledge for product teams.",
+    "read_time": "4 min"
+  }
+]
