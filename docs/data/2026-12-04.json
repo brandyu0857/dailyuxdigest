@@ -1,0 +1,59 @@
+[
+  {
+    "title": "2026 App Store Awards",
+    "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+    "source": "Apple Newsroom",
+    "description": "Apple's official announcement of the 2026 App Store Award winners highlights 17 exceptional apps and games that set new standards for user experience. A valuable reference for understanding what Apple considers exemplary design and functionality.",
+    "read_time": "4 min",
+    "featured": true
+  },
+  {
+    "title": "The people who hold design systems together",
+    "url": "https://uxdesign.cc/the-people-who-hold-design-systems-together-5cca9f694111?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "Explores the critical role of 'glue people'\u2014those who facilitate collaboration and maintain design systems across organizations. A must-read for design leaders trying to understand what makes design systems actually work in practice.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Will designers be granted access to the code repository?",
+    "url": "https://elchdl.com/notes/essays/designers-in-the-repo/",
+    "source": "elchdl",
+    "description": "Argues that designers need closer proximity to code\u2014not to write it, but to understand and shape what ships to production. A timely essay on bridging the designer-developer gap in modern product teams.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Machines are trying to get gut feelings while you're telling me to ignore mine",
+    "url": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d",
+    "source": "UX Collective",
+    "description": "Examines the paradox of intuition in design as AI systems learn to replicate human instinct. A thought-provoking piece on how AI is reshaping our understanding of design intuition and expertise.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "System 0\u2122",
+    "url": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
+    "source": "The Brand Identity",
+    "description": "Arc'teryx's new circular platform integrates products, services, and business model into a cohesive system designed for sustainability. An inspiring case study of how design systems extend beyond UI to shape entire business models and customer journeys.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Claude Agents 2.0: How to Build the NEW Generation of AI Agents",
+    "url": "https://uxplanet.org/claude-agents-2-0-how-to-build-the-new-generation-of-ai-agents-a037251e74b5?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet",
+    "description": "Breaks down how the latest Claude AI models enable autonomous task completion and what this means for designing AI-driven products. Essential reading for designers building the next wave of AI-powered applications.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Hope lies where autocracies fail",
+    "url": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A philosophical exploration of how grassroots adaptability outlasts top-down control, and what this means as LLMs reshape our world. A reflective piece for designers thinking about the broader societal impact of their work.",
+    "read_time": "9 min"
+  },
+  {
+    "title": "Soil, seeds and weather",
+    "url": "https://infinitegarden.com/articles/soil-seeds-and-weather",
+    "source": "Infinite Garden",
+    "description": "Discusses adding scoped memory, learned priors, and reflexive sensing to agent platforms\u2014practical insights for designing smarter, more contextual AI systems. A technical yet accessible guide for product teams building advanced AI features.",
+    "read_time": "6 min"
+  }
+]
