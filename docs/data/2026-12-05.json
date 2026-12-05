@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Attach videos to the Figma agent",
+    "url": "https://www.figma.com/release-notes/?title=attach-videos-to-the-figma-agent",
+    "source": "Figma",
+    "description": "Figma's AI agent now supports MP4 video attachments up to 50 MB, enabling designers to use videos as visual references for design creation and updates. This enhancement streamlines the design feedback loop by allowing richer, more contextual communication within the design tool.",
+    "read_time": "2 min",
+    "featured": true
+  },
+  {
+    "title": "UX Research Cheat Sheet",
+    "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "source": "NN/g",
+    "description": "A practical reference guide for selecting the right UX research methods at each stage of product development\u2014Discover, Explore, Test, and Listen. This essential resource helps teams make informed decisions about which research activities deliver the most value for their current phase.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Design Systems 101",
+    "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "source": "NN/g",
+    "description": "An authoritative overview of design systems as the foundation for scaling design across organizations. Learn how design systems reduce redundancy, establish shared language, and ensure visual consistency across all digital touchpoints.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "To write better, break the rules",
+    "url": "https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A provocative essay challenging conventional writing wisdom in the UX field, arguing that traditional rules no longer serve modern communication needs. This perspective shift is crucial for designers and writers looking to create more impactful, authentic content.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "RIGHT Way to Build Claude Apps",
+    "url": "https://uxplanet.org/right-way-to-build-claude-apps-726d45ec6da1?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet",
+    "description": "A practical guide to building desktop applications with Claude's new app-building feature, covering best practices for integrating AI capabilities into user experiences. Essential reading for designers and developers exploring the emerging space of AI-native applications.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Strings in text-overflow: A Win for Truncated Text!",
+    "url": "https://css-tricks.com/css-text-overflow-strings/",
+    "source": "CSS-Tricks",
+    "description": "An exploration of the CSS text-overflow property's string capability, offering more flexible alternatives to traditional ellipsis for truncating text. This technical deep-dive helps designers and developers implement sophisticated text handling that improves readability and UX.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "Naksa",
+    "url": "https://www.producthunt.com/products/naksa",
+    "source": "Product Hunt",
+    "description": "A free, self-hostable solution for PDF signing, whiteboarding, and diagram creation that prioritizes user privacy and data ownership. This tool addresses growing demand for secure, privacy-first alternatives to cloud-dependent design and documentation tools.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Doodle 1.0 for Windows",
+    "url": "https://www.producthunt.com/products/doodle-5",
+    "source": "Product Hunt",
+    "description": "A voice-activated tool that transforms spoken words into meeting notes and actionable insights while supporting skill development. This launch expands accessibility for capturing and organizing information, particularly for teams working across distributed environments.",
+    "read_time": "3 min"
+  }
+]
