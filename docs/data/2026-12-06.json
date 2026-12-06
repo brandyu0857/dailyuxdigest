@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Every dog in NYC",
+    "url": "https://everydog.nyc/",
+    "source": "Sidebar",
+    "description": "This comprehensive visualization of 96,459 dog licenses across NYC neighborhoods reveals fascinating urban demographics and breed preferences by location. It's a compelling example of how public data can be transformed into engaging, shareable interactive experiences.",
+    "read_time": "3 min",
+    "featured": true
+  },
+  {
+    "title": "Google Pillowfort",
+    "url": "https://www.producthunt.com/products/google",
+    "source": "Product Hunt",
+    "description": "Google's new AI canvas enables designers and developers to sketch, build, and edit playable games directly in browser with AI assistance. This represents a significant shift in game design tooling, lowering barriers for rapid prototyping and creative experimentation.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "Molmo 3",
+    "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+    "source": "Product Hunt",
+    "description": "Allen Institute releases open-source vision-language models (4B/8B) with 3D grounding capabilities, providing designers and developers with accessible alternatives to proprietary AI vision models. This democratization of advanced AI could unlock new possibilities for spatial design and AR applications.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Spyfolio",
+    "url": "https://www.producthunt.com/products/spyfolio",
+    "source": "Product Hunt",
+    "description": "Spyfolio automates competitor analysis for SaaS products with bi-weekly email digests, helping product managers and strategists stay informed on market moves without manual research. This tool saves teams hours of competitive intelligence work each week.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Lineage",
+    "url": "https://www.producthunt.com/products/lineage-4",
+    "source": "Product Hunt",
+    "description": "Lineage applies git-style version control visualization to research papers, making it easier for teams to track iterations and collaborative changes in academic work. This bridges the gap between software development practices and scholarly research workflows.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "AsoX",
+    "url": "https://www.producthunt.com/products/asox",
+    "source": "Product Hunt",
+    "description": "AsoX enables indie iOS and Android developers to optimize app store listings using Apple Ads data insights, giving solo creators access to data-driven ASO strategies typically reserved for larger studios. This levels the playing field for indie app marketing.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "PandaProbe",
+    "url": "https://www.producthunt.com/products/pandaprobe",
+    "source": "Product Hunt",
+    "description": "PandaProbe reduces agent errors through intelligent monitoring and feedback, addressing a critical pain point in customer service and support operations. This tool directly improves customer experience quality and agent performance metrics.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Rex by Superlogical",
+    "url": "https://www.producthunt.com/products/superlogical",
+    "source": "Product Hunt",
+    "description": "Rex reimagines the terminal experience with a modern, intuitive interface designed for contemporary developer workflows. This signals an emerging trend of making traditionally technical tools more accessible and visually refined.",
+    "read_time": "4 min"
+  }
+]
