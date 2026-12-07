@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Designing Google for the AI era",
+    "url": "https://design.google/library/google-ai-era-visual-identity",
+    "source": "Sidebar",
+    "description": "Google reveals how they developed a unified visual language optimized for the AI era, featuring dynamic icons, hue-shifted colors, and refined typography. This case study demonstrates how major tech companies are rethinking visual systems to accommodate AI-driven interfaces and adaptive experiences.",
+    "read_time": "6 min",
+    "featured": true
+  },
+  {
+    "title": "Product design in an AI world",
+    "url": "https://hcokim.com/ai-design",
+    "source": "Sidebar",
+    "description": "An insightful perspective on how AI is fundamentally reshaping product design by eliminating busywork and elevating designers' strategic role. This essay explores the intersection of mass production, taste, and AI's impact on design workflows\u2014essential reading for anyone navigating the AI transition.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "A forklift to pick a daisy",
+    "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "A critical analysis of why many AI features fail by over-engineering solutions that replace simple, functional tools. This piece challenges designers to build software that gets out of the way and lets work get done, offering valuable perspective on feature bloat in the AI era.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "How the Top 1% Use Claude",
+    "url": "https://uxplanet.org/how-the-top-1-use-claude-210f7cbf23c9?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet - Medium",
+    "description": "Anthropic's research reveals usage patterns and habits of elite Claude users, offering data-driven insights into how power users maximize AI tools. These findings are valuable for product managers and designers building AI-first experiences.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "In the spotlight: The winners of Readymag Websites of the Year",
+    "url": "https://bit.ly/side-mag6",
+    "source": "Sidebar",
+    "description": "A curated showcase of award-winning websites selected by jury, community, and design leaders, demonstrating current standards for exceptional web design. Perfect for inspiration and understanding what constitutes excellence in modern web design practice.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Every AI word of 2026",
+    "url": "https://armanckeser.com/writing/ai-words-2026",
+    "source": "Sidebar",
+    "description": "A linguistic analysis of how AI terminology has evolved across Hacker News, GitHub, and AI engineering communities since 2023, tracking which terms have staying power. This research helps designers and product leaders understand the evolving vocabulary shaping AI discourse.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Morrow",
+    "url": "https://www.producthunt.com/products/morrow-5",
+    "source": "Product Hunt",
+    "description": "A unified knowledge management platform designed for companies to coordinate both human teams and AI agents, addressing a critical gap in multi-agent collaboration. This product represents an emerging category of AI-human infrastructure that product leaders should understand.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Ante",
+    "url": "https://www.producthunt.com/products/ante-3",
+    "source": "Product Hunt",
+    "description": "A next-generation knowledge base purpose-built for the AI era, designed to work seamlessly with AI agents and assistants. This product exemplifies how foundational tools are being reimagined to leverage AI capabilities rather than add them superficially.",
+    "read_time": "3 min"
+  }
+]
