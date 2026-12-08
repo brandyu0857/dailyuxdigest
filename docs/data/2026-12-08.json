@@ -1,0 +1,59 @@
+[
+  {
+    "title": "How To Make Your Design System Documentation AI-Ready",
+    "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+    "source": "Smashing Magazine",
+    "description": "Based on 1,000+ agent runs, this practical guide reveals how AI systems interact with design documentation and where they typically fail. Learn concrete strategies to structure your design system docs so AI agents can reliably use them, preparing your team for the future of AI-assisted design workflows.",
+    "read_time": "7 min",
+    "featured": true
+  },
+  {
+    "title": "Why your design conversations with leadership need to be brilliant and short",
+    "url": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "This essay distills a critical skill for design leaders: knowing when to stop talking to maximize executive impact. Discover how brevity and clarity can transform your influence in the C-suite and move design decisions forward faster.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Why people ignore emergency alerts: writing for the exhausted",
+    "url": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "Exploring the psychology behind alert fatigue and information design failures, this article reveals why critical emergency messages get ignored and how to write copy that breaks through exhaustion and uncertainty. Essential reading for anyone designing safety-critical communications.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "The human-centered approach designers bring to AI evals",
+    "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "As AI evaluation practices evolve, this article makes a compelling case for why UX designers should have a seat at the table in assessing AI reliability and behavior. Learn how user research methodologies can improve how we build trust in AI systems.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Design systems as infrastructure",
+    "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+    "source": "Sidebar",
+    "description": "This strategic piece reframes design systems not as documentation tools but as organizational infrastructure that scales quality and governs output. Perfect for design leaders seeking to elevate how they position design systems' business value.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Is the way organisations think the next frontier of design?",
+    "url": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "As AI becomes embedded in organizational thinking, this thought-provoking essay suggests that design's most exciting opportunities may shift from products and services to shaping how companies think and decide. A forward-looking perspective on design's evolving scope.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "Evals by Agnost AI",
+    "url": "https://www.producthunt.com/products/agnost-ai",
+    "source": "Product Hunt",
+    "description": "This new tool automates AI agent evaluation maintenance, reducing manual work in assessing AI reliability at scale. For product teams building with AI, it's a practical solution to a growing challenge in quality assurance workflows.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Trigger.dev: Agent observability",
+    "url": "https://www.producthunt.com/products/trigger-dev",
+    "source": "Product Hunt",
+    "description": "Designed for teams deploying AI agents in production, this observability platform helps diagnose why runs fail and enables replay for debugging. A critical infrastructure tool as AI agents become more central to product experiences.",
+    "read_time": "3 min"
+  }
+]
