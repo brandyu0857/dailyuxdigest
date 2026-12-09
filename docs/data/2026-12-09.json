@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Canva Cora",
+    "url": "https://www.producthunt.com/products/canva",
+    "source": "Product Hunt",
+    "description": "Canva's new AI agent that autonomously builds complete design projects while keeping everything editable, representing a significant step toward AI-assisted collaborative design. This tool bridges the gap between concept and production for teams with limited design resources.",
+    "read_time": "3 min",
+    "featured": true
+  },
+  {
+    "title": "How I use AI as a solo designer",
+    "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
+    "source": "UX Collective",
+    "description": "A candid firsthand account of AI tool integration in solo design practice, covering both effective workflows and genuine failures. This practical perspective helps designers understand realistic expectations and opportunities when adopting AI into their daily work.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Care as a feature",
+    "url": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "An insightful exploration of how design decisions impact real human circumstances, using a compelling real-world scenario to illustrate why thoughtful feature design matters beyond aesthetics. This essay challenges designers to consider the broader life implications of their product choices.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Claude Code's Biggest Bottleneck (And How to Fix It)",
+    "url": "https://uxplanet.org/claude-codes-biggest-bottleneck-and-how-to-fix-it-52ccd891004e?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet",
+    "description": "Identifies the critical shift in AI-assisted design and development: validation has become the new bottleneck, not creation. This insight is essential for teams adopting AI tools to understand where human expertise remains irreplaceable.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Software is dead, personalized software is not",
+    "url": "https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html",
+    "source": "Stay Caffeinated",
+    "description": "A provocative thesis on how AI-powered personalization is fundamentally reshaping the software industry and app store economics. This forward-looking perspective challenges conventional thinking about software distribution and product sustainability.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "Designing disagreement, embracing AI, 2026 design awards",
+    "url": "https://uxdesign.cc/designing-disagreement-embracing-ai-2026-design-awards-7baedcac8cff?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A curated weekly digest exploring how designers should approach disagreement in AI-augmented workflows and celebrating standout 2026 design work. This roundup captures the pulse of contemporary design discourse and emerging best practices.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "Book of Shapes",
+    "url": "https://bookofshapes.com/",
+    "source": "Sidebar",
+    "description": "A free, browser-based tool that generates customizable SVG patterns with live preview and direct Figma integration, eliminating barriers to pattern design. This resource democratizes pattern generation for designers of all skill levels.",
+    "read_time": "2 min"
+  },
+  {
+    "title": "Playgrnd",
+    "url": "https://www.playgrnd.tools/",
+    "source": "Sidebar",
+    "description": "A collection of 52 single-purpose generative design tools accessible directly in the browser with no account required, designed for rapid experimentation and ideation. This comprehensive suite empowers designers to quickly explore different generative approaches without friction.",
+    "read_time": "2 min"
+  }
+]
