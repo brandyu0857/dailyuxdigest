@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+    "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+    "source": "Smashing Magazine",
+    "description": "Ben Callahan's new book distills years of design systems expertise into a practical framework for scaling and maintaining systems as organizations grow. A timely resource for design leaders managing complex, evolving design systems.",
+    "read_time": "4 min",
+    "featured": true
+  },
+  {
+    "title": "Claude Prompting 2.0: 8 New Rules for Better Results",
+    "url": "https://uxplanet.org/claude-prompting-2-0-8-new-rules-for-better-results-b74ca67e8170?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet",
+    "description": "Anthropic has released best practices for prompt engineering that reveal common anti-patterns limiting AI performance. For designers and product managers leveraging AI tools, understanding these rules can dramatically improve output quality and consistency.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "A forklift to pick a daisy",
+    "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-5e3664708204",
+    "source": "UX Design",
+    "description": "This thoughtful critique examines how AI features often over-complicate workflows that previously worked well, arguing that the best software gets out of the way. A must-read for product teams deciding whether to add AI or refine existing tools.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "State of AI 2026",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "source": "OpenRouter",
+    "description": "An data-driven year-in-review analyzing 3.1 quadrillion tokens to reveal global AI usage patterns, adoption trends, and emerging behaviors across industries. Essential reading for understanding where the AI market is heading in 2027.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "Temp love: why de-slopping comes too late",
+    "url": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "This article explores how designers fall in love with AI-generated mockups at first sight, similar to temp music in film, but fail to refine them afterward. It challenges teams to treat AI outputs as rough drafts, not final deliverables.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "CSS Wrapped 2026",
+    "url": "https://chrome.dev/css-wrapped-2026/",
+    "source": "Chrome Developers",
+    "description": "Chrome shipped 33 new web UI features this year, from advanced CSS components to HTML rendering improvements, fundamentally expanding what designers and developers can build natively. A comprehensive guide to the latest CSS capabilities shaping modern web design.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "AI slop has an author",
+    "url": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A critical examination of accountability when AI-assisted work produces poor results\u2014shifting focus from blaming tools to examining human decision-making. Important for teams integrating AI into their workflows to maintain quality standards.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "What the data center boom looks like from the sky",
+    "url": "https://www.nytimes.com/interactive/2026/10/05/upshot/data-center-scale.html?unlocked_article_code=1.VVE.ewUB.ZOAuawC9sohN&smid=url-share",
+    "source": "New York Times",
+    "description": "An interactive visual story revealing the massive scale of America's data center expansion, transforming landscapes nationwide to support AI and cloud computing growth. Essential context for understanding the infrastructure powering the products designers build.",
+    "read_time": "6 min"
+  }
+]
