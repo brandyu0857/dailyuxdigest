@@ -1,0 +1,59 @@
+[
+  {
+    "title": "The human-centered approach designers bring to AI evals",
+    "url": "https://uxdesign.cc/the-human-centered-approach-designers-bring-to-ai-evals-bb92a2244265",
+    "source": "Sidebar",
+    "description": "Argues that UX designers should have a central role in evaluating AI system reliability since they understand real user contexts better than traditional metrics. This positions design as a critical bridge between AI capability and user trust.",
+    "read_time": "5 min",
+    "featured": true
+  },
+  {
+    "title": "Watching users is how you make products better",
+    "url": "https://jan.miksovsky.com/posts/2026/11-23-observing-users.html",
+    "source": "Sidebar",
+    "description": "A timely reminder that user observation remains the foundation of good product design, even as organizations chase AI trends. This essay challenges the temptation to skip foundational research and advocates for maintaining focus on real user needs in an era of hype.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "I've seen this movie before: what past technology waves tell us about AI",
+    "url": "https://uxdesign.cc/ive-seen-this-movie-before-what-past-technology-waves-tell-us-about-ai-044d9e1d90e8?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "Drawing parallels from previous technology cycles (web, mobile, cloud), this analysis outlines four recurring dynamics that predict AI's trajectory: novelty, overreach, shakeout, and infrastructure maturity. Essential reading for designers and product leaders to navigate current AI hype with historical perspective.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "Design, meet the lawyers",
+    "url": "https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "The EU's Digital Fairness Act introduces legal requirements for design decisions, making compliance part of the design process itself. This article argues DesignOps must evolve into RegOps to handle new legal deliverables, reshaping how teams approach design governance.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "So all software is free as in money now?",
+    "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+    "source": "Sidebar",
+    "description": "Explores the paradox of AI-generated software clones that undercut premium products\u2014while technically replicable, they fail to replicate user trust and ecosystem value. A sharp analysis of what actually differentiates products in an era of commoditized code.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "Everybody is a sh*t designer: why design is being overlooked",
+    "url": "https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "Critiques how design quality degrades under delivery pressure, with aesthetics and coherence sacrificed first. This wake-up call advocates for designers to reclaim focus on systems thinking and comprehensive design practices rather than reactive execution.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Do readability scores actually measure readability?",
+    "url": "https://gerireid.com/blog/do-readability-scores-measure-readability/",
+    "source": "Sidebar",
+    "description": "Questions the validity of automated readability metrics that claim to measure content accessibility, revealing the gap between quantified scores and actual user comprehension. Essential for content designers and strategists rethinking how they validate writing effectiveness.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Claude 2.0: 5 New Features You Should Try",
+    "url": "https://uxplanet.org/claude-2-0-5-new-features-you-should-try-a11263ad7453?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet - Medium",
+    "description": "A practical breakdown of Claude's latest capabilities and how designers and product teams can apply them to workflows. Useful for staying current on AI tool updates that directly impact design and prototyping processes.",
+    "read_time": "4 min"
+  }
+]
