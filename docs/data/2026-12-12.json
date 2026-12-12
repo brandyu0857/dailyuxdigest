@@ -1,0 +1,59 @@
+[
+  {
+    "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+    "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "source": "Nielsen Norman Group",
+    "description": "Moving beyond casual AI tool usage, this guide identifies six essential proficiencies that enable UX professionals to extract real value from AI in their work. A practical framework for designers and product managers looking to integrate AI meaningfully into their practice.",
+    "read_time": "6 min",
+    "featured": true
+  },
+  {
+    "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+    "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+    "source": "Smashing Magazine",
+    "description": "Explore the evolution of UI design trends from skeuomorphism and flat design through neumorphism, glassmorphism, and Apple's Liquid Glass. This comprehensive guide examines how design paradigms shape the way interfaces look, feel, and behave\u2014essential reading for staying current with emerging design directions.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "Your plane is built to withstand the worst. Why isn't your product?",
+    "url": "https://uxdesign.cc/your-plane-is-built-to-withstand-the-worst-why-isnt-your-product-07f4eb291abc?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "Drawing lessons from aviation engineering, this essay challenges product designers to adopt robust failure management and resilience principles. A thought-provoking perspective on how industries built on safety can teach us better UX design practices.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Claude Explore: The Beginning of Anthropic's App Store",
+    "url": "https://uxplanet.org/claude-explore-the-beginning-of-anthropics-app-store-72048f2b2628?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet",
+    "description": "Anthropic launches its answer to AI app ecosystems with Claude Explore, signaling a major shift in how AI assistants will distribute specialized capabilities. This move mirrors successful app store models and could reshape the competitive landscape for AI platforms.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "GPT-6.3 Astra",
+    "url": "https://www.producthunt.com/products/openai",
+    "source": "Product Hunt",
+    "description": "OpenAI's latest flagship model introduces multimodal capabilities\u2014seeing, hearing, and operating autonomously for extended periods. This significant product launch represents a leap in AI reasoning and practical application across design and product workflows.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Form follows prompt",
+    "url": "https://uxdesign.cc/form-follows-prompt-3e8ddeb42f2e?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A reflective essay on how AI-driven prompt design is reshaping UX workflows and professional practices in 2026. The author explores the tension between rapid AI-driven change and traditional design methodologies, relevant to anyone adapting their practice.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Styling <audio> and <video> with CSS",
+    "url": "https://css-tricks.com/styling-audio-video-css/",
+    "source": "CSS-Tricks",
+    "description": "A practical technical guide to styling HTML audio and video elements with CSS\u2014addressing a commonly overlooked area in web design. Essential for designers and front-end developers building modern media-rich interfaces.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Top 10 UX Study Guides and Glossaries: 2026 Edition",
+    "url": "https://www.nngroup.com/articles/top-guides-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "source": "Nielsen Norman Group",
+    "description": "A curated compilation of the most popular UX learning resources from 2026, serving as both a reference tool and a snapshot of what the community found most valuable. Ideal for anyone looking to deepen their UX knowledge strategically.",
+    "read_time": "4 min"
+  }
+]
