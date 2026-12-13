@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Every blocker is a tool you haven't built yet",
+    "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "A practical guide arguing that design teams can unlock faster, better iteration by building small internal tools to eliminate workflow friction. This philosophy reframes process bottlenecks as design opportunities, offering actionable insights for design leaders looking to improve team velocity.",
+    "read_time": "6 min",
+    "featured": true
+  },
+  {
+    "title": "How to lose a streak of loyal users",
+    "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "This essay examines Duolingo's approach to user engagement and retention, revealing how over-reliance on gamification and AI-driven feature expansion can paradoxically alienate the loyal users who built the platform's success. A timely case study for designers navigating the tension between growth metrics and sustainable user satisfaction.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "How learning about code changed the way I design with AI",
+    "url": "https://uxdesign.cc/how-learning-about-code-changed-the-way-i-design-with-ai-30031194c958?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "A reflective essay exploring how foundational technical literacy enables designers to collaborate more effectively with AI tools and developers, moving beyond surface-level prompting to deeper system thinking. Essential reading for designers seeking to level up in an AI-augmented workflow.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "AI won't tell you what you need to hear. Your idea sucks.",
+    "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "A critical perspective on the limitations of AI feedback in design iteration, arguing that human-centered research remains irreplaceable for uncovering unfiltered insights and uncomfortable truths. A sobering reminder that AI amplifies confirmation bias rather than challenging it.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Teenage Engineering's KO-Amp is almost a knockout",
+    "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+    "source": "Design | The Verge",
+    "description": "A design analysis of Teenage Engineering's latest hardware product, exploring how ambitious industrial design can deliver unexpected value\u2014while occasionally prioritizing aesthetic boldness over practical usability. A masterclass in design philosophy and trade-offs.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Slop Sans",
+    "url": "https://www.mixfont.com/experiments/slop-sans",
+    "source": "Sidebar",
+    "description": "A satirical yet insightful design experiment that captures the visual vernacular of AI-generated content through a freely available typeface, sparking conversation about AI's aesthetic conventions and their spread through digital culture. Both a commentary and a tool for designers.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "An ever sharper tool",
+    "url": "https://uxdesign.cc/an-ever-sharper-tool-e995d832a72b?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "A philosophical exploration of how technology (photography, AI) fundamentally changes how creators perceive and interpret the world, raising questions about authorship, observation, and design intent in an AI-saturated landscape. Thought-provoking for design leaders.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "Aucert",
+    "url": "https://www.producthunt.com/products/aucert",
+    "source": "Product Hunt",
+    "description": "An emerging tool that automates mobile app testing across builds using AI, addressing a real pain point in development workflows and potentially reducing QA cycles. Signals growing demand for AI-powered quality assurance in product development.",
+    "read_time": "2 min"
+  }
+]
