@@ -1,0 +1,59 @@
+[
+  {
+    "title": "AI design process",
+    "url": "https://vanjek.co/bits/design-process",
+    "source": "Vanjek",
+    "description": "A transparent walkthrough of a modern design workflow from sketches to coded prototypes, showing how AI tools integrate into real production. Practical for designers wanting to see contemporary process workflows.",
+    "read_time": "4 min",
+    "featured": true
+  },
+  {
+    "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
+    "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A thoughtful critique of over-engineered software and the lost art of simplicity in design. This essay advocates for tools that do one thing well, load quickly, and remain consistent\u2014a refreshing counter-argument to bloated, AI-driven feature sprawl.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Look harder",
+    "url": "https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/",
+    "source": "Codrops",
+    "description": "An inspiring interview with Tokyo-based designer Anton Sokolov about his unconventional creative process, including 3D journaling and building custom tools. Offers valuable insights into how designers can deepen their practice through intentional observation and self-made tooling.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Visualizing code helps a lot",
+    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+    "source": "Robi Moller",
+    "description": "A practical critique of how LLMs present code and an argument for visual representations that improve comprehension. This piece is essential reading for designers and developers frustrated with text-heavy AI explanations.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Everything that hasn't changed",
+    "url": "https://lethain.com/everything-that-hasnt-changed/",
+    "source": "Will Larson",
+    "description": "A grounding perspective on how much of design and product fundamentals remain constant despite constant hype cycles. Perfect for leaders who need perspective on what actually matters amid AI and tool churn.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "PixVerse V7",
+    "url": "https://www.producthunt.com/products/pixverse",
+    "source": "Product Hunt",
+    "description": "PixVerse releases its flagship AI video generation model with improvements in speed and precision, representing a significant leap in accessible video production tools. This matters for designers and product teams adopting AI for content creation workflows.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Enio",
+    "url": "https://www.producthunt.com/products/enio",
+    "source": "Product Hunt",
+    "description": "A local AI agent that performs tasks directly on your computer signals a shift toward privacy-first, on-device AI assistants. This addresses key concerns around data security and represents an important alternative to cloud-dependent AI tools.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Doc2Doodle",
+    "url": "https://www.producthunt.com/products/doc2doodle",
+    "source": "Product Hunt",
+    "description": "A tool that transforms documents into AI-generated explainer videos addresses the content accessibility challenge and could reshape how teams communicate complex information. Useful for product and UX teams exploring new content formats.",
+    "read_time": "3 min"
+  }
+]
