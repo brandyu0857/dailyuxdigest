@@ -1,0 +1,59 @@
+[
+  {
+    "title": "How to prevent drift in your Design System",
+    "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+    "source": "Figma Blog",
+    "description": "Design systems often lose maintainability when generated code disconnects from design intent. This guide explores practical strategies to keep code and design in sync, ensuring long-term scalability and consistency across teams.",
+    "read_time": "6 min",
+    "featured": true
+  },
+  {
+    "title": "B2B General Ecommerce Quantitative UX: 3 High-Level Takeaways from 30+ Charts",
+    "url": "https://baymard.com/research-articles/b2b-quantitative-ux-insights-2026",
+    "source": "Baymard Institute",
+    "description": "Baymard's latest quantitative research distills insights from 30+ data visualizations on B2B ecommerce UX patterns. This research-backed analysis provides actionable takeaways for optimizing B2B platforms, backed by real user data and behavioral metrics.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Behind the curtain: the importance of transparency in gamification and AI",
+    "url": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "Trust in digital products hinges on transparency\u2014users need to understand how systems work to genuinely adopt them. This essay examines why explainability in AI and gamified interfaces is essential for user confidence and ethical design.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "Stop answering me. Show me where I am.",
+    "url": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "The next generation of AI interfaces should focus on spatial navigation and contextual understanding rather than isolated answers. This thought piece challenges the current chatbot paradigm and proposes a more immersive, explorable alternative.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
+    "url": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "Insights from Tokyo's major design conference reveal how AI is reshaping design practice across industries. This first-hand account highlights emerging trends and practical lessons from leading design practitioners.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Debugging Mobile Applications On Real Devices",
+    "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+    "source": "Smashing Magazine",
+    "description": "Mobile apps behave differently across devices, OS versions, and network conditions\u2014requiring specialized debugging approaches. This comprehensive guide covers common challenges, best practices, and essential tools for effective mobile app debugging.",
+    "read_time": "9 min"
+  },
+  {
+    "title": "OpenType to Unicode",
+    "url": "https://microsoft.design/articles/opentype-to-unicode/",
+    "source": "Microsoft Design",
+    "description": "Expanding typographic support across languages and platforms requires bridging OpenType and Unicode standards. This technical deep-dive explores how to design systems that serve global audiences with linguistic and cultural nuance.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Bringing streaming super resolution to Windows 11 PCs",
+    "url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+    "source": "Microsoft Command Line Blog",
+    "description": "Microsoft introduces lightweight super resolution models that enhance video quality in real-time without heavy computational overhead. This innovation opens new possibilities for accessible, high-performance visual experiences on consumer devices.",
+    "read_time": "4 min"
+  }
+]
