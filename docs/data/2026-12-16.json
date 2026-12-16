@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Human-in-the-loop AI needs more than an \"Approve\" button",
+    "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "A practical guide on designing meaningful human oversight into AI systems, exposing how approval buttons create false security while users click through without reading. Essential reading for anyone building AI-augmented products.",
+    "read_time": "6 min",
+    "featured": true
+  },
+  {
+    "title": "AI isn't to blame. The people who own it are.",
+    "url": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "This thought-provoking essay reframes the AI accountability debate by shifting focus from technology to those who control it, examining real-world harms like artwork theft and job displacement. It offers designers and product leaders a critical perspective on ethical responsibility in AI deployment.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Top Design Trends for 2027: Agentic UX, Distinctive Branding, and AI-Ready Web Design",
+    "url": "https://dribbble.com/stories/2026/12/15/top-design-trends-2027",
+    "source": "Dribbble",
+    "description": "A forward-looking analysis of emerging design paradigms including agentic interfaces and AI-integrated workflows that will shape product design in the coming year. Critical for staying ahead of industry shifts.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "The \"can't they just\" conundrum",
+    "url": "https://www.24a11y.com/2026/the-cant-they-just-conundrum/",
+    "source": "24 Accessibility",
+    "description": "Hannah Wagner explores how dismissive language reveals systemic design failures around accessibility rather than individual oversight. A timely reminder that inclusive design requires structural change, not quick fixes.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "GTA 6 and what AI doesn't design",
+    "url": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "An insightful perspective on the irreplaceable value of human design through the lens of Grand Theft Auto VI's creative vision. Challenges overconfidence in AI design capabilities by highlighting the craft and intentionality that separates great design.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "You too need a design factory",
+    "url": "https://josefrichter.design/blog/design-factories",
+    "source": "Josef Richter Design",
+    "description": "An exploration of organizational design patterns using Ramp's brand team as a case study, demonstrating how systematic approaches scale design output and consistency. Practical for teams looking to improve design operations.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "How a 40-year-old design solution can help a new AI problem",
+    "url": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "A clever piece connecting historical design patterns to contemporary AI challenges, suggesting that timeless principles remain relevant in solving emerging problems. Bridges the gap between classic UX thinking and modern AI interfaces.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "20 Claude Anti-patterns That Lead To Poor Performance",
+    "url": "https://uxplanet.org/20-claude-anti-patterns-that-lead-to-poor-performance-c471dad889a4?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet - Medium",
+    "description": "A practical technical guide identifying common mistakes when working with Claude 5, helping designers and developers optimize AI interactions. Directly applicable for teams building AI-augmented products.",
+    "read_time": "8 min"
+  }
+]
