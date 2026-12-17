@@ -1,0 +1,59 @@
+[
+  {
+    "title": "AI made our prototypes look finished before anyone decided anything",
+    "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-any-one-decided-anything-32cb185a1139",
+    "source": "UX Collective",
+    "description": "A design team discovered that AI-generated polish on prototypes was prematurely validating untested assumptions, so they halted testing and redesigned their approach. This practical case study reveals a critical UX risk when AI makes rough ideas look production-ready.",
+    "read_time": "8 min",
+    "featured": true
+  },
+  {
+    "title": "You can have power over AI's presence in your life",
+    "url": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/",
+    "source": "Sidebar",
+    "description": "Anil Dash challenges the narrative that AI's integration into daily life is inevitable, arguing that alternatives already exist and users have more agency than they realize. This thought-provoking piece reframes the design conversation around user autonomy and pushes back against tech inevitability.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Evidence from scaling agents at Anthropic",
+    "url": "https://www.anthropic.com/institute/scaling-agents",
+    "source": "Sidebar",
+    "description": "Anthropic shares real-world findings from eight months of deploying AI agents, revealing what larger agent teams actually accomplish in research and production environments. Essential reading for understanding the current state and limitations of agent AI beyond the hype.",
+    "read_time": "9 min"
+  },
+  {
+    "title": "AI won't tell you what you need to hear",
+    "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca",
+    "source": "UX Collective",
+    "description": "This UX essay explores why AI tools, despite their sophistication, cannot replace human research and critical feedback in design validation. It's a vital counterpoint for teams tempted to outsource decision-making to AI systems.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Keeping a conversation honest",
+    "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29",
+    "source": "UX Collective",
+    "description": "The author built an AI system to transcribe and summarize a Yale symposium but encountered the core challenge of preventing hallucinations and fabrications in AI-generated content. This practical deep-dive reveals the hidden complexity behind seemingly simple AI applications.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "The most interesting question in the world right now",
+    "url": "https://michaelrbock.com/most/",
+    "source": "Sidebar",
+    "description": "Michael Bock poses a fundamental question about why AI agents haven't fully automated knowledge work despite rapid advances, examining the gap between capability and deployment. A thought-provoking analysis that contextualizes the current hype around AI agents.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "How to Make Claude Code 10x Better",
+    "url": "https://uxplanet.org/how-to-make-claude-code-10x-better-d4908a4ed996",
+    "source": "UX Planet",
+    "description": "This practical guide challenges the common assumption that better prompts are the key to improved AI coding results, offering deeper insights into optimizing Claude's performance. Essential for product and design teams integrating AI coding assistants into workflows.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Gemini Live 1 & Gemini Live Duplex 1",
+    "url": "https://www.producthunt.com/products/google",
+    "source": "Product Hunt",
+    "description": "Google's latest Gemini upgrade enables real-time multimodal AI interactions with simultaneous seeing, listening, and speaking capabilities. This represents a significant step toward more natural human-AI interfaces and signals the direction of conversational AI design.",
+    "read_time": "3 min"
+  }
+]
