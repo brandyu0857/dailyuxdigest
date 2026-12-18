@@ -1,0 +1,59 @@
+[
+  {
+    "title": "The Accessibility Debt Of Vibe Coding",
+    "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+    "source": "Smashing Magazine",
+    "description": "A timely exploration of how rapid AI-assisted development can inadvertently create accessibility debt by reproducing inaccessible patterns. The article provides practical guidance on what automated testing can catch and strategies to build accessible products at speed.",
+    "read_time": "8 min",
+    "featured": true
+  },
+  {
+    "title": "How to lose a streak of loyal users",
+    "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9",
+    "source": "UX Collective",
+    "description": "An insightful case study examining how Duolingo's aggressive AI integration risks alienating its most engaged users. This piece reveals the tension between innovation and user retention, offering critical lessons for product teams betting on AI-driven features.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Does accessibility reduce the cost of AI?",
+    "url": "https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/",
+    "source": "Karl Groves",
+    "description": "A data-driven analysis debunking claims that accessibility practices inherently reduce AI development costs. This critical examination challenges industry assumptions and provides UX professionals with realistic expectations about the accessibility-efficiency tradeoff.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "The safe AI choice means paying a premium to fall behind",
+    "url": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce",
+    "source": "UX Collective",
+    "description": "A provocative essay examining how risk-averse AI adoption strategies paradoxically lead to higher costs and slower innovation. Essential reading for product leaders navigating the tension between organizational risk management and competitive necessity.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Spitball",
+    "url": "https://www.producthunt.com/products/spitball",
+    "source": "Product Hunt",
+    "description": "A new tool that transforms team brainstorming sessions directly into working prototypes, potentially streamlining the idea-to-prototype workflow that many design teams struggle with. This addresses a real bottleneck in collaborative design processes.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Revolte 2.0",
+    "url": "https://www.producthunt.com/products/revolte",
+    "source": "Product Hunt",
+    "description": "A software factory platform emphasizing human oversight and approval gates for AI-generated code, addressing critical concerns about maintaining quality control and accountability in automated development workflows.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Drawably",
+    "url": "https://www.drawably.dev/",
+    "source": "Sidebar",
+    "description": "A minimalist UI component library featuring hand-drawn aesthetics that regenerate on each mount, offering designers a fresh alternative to polished interfaces and demonstrating how constraint can drive creative design solutions.",
+    "read_time": "2 min"
+  },
+  {
+    "title": "The \"jigglenomics\" of GTA VI",
+    "url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4",
+    "source": "UX Collective",
+    "description": "An unconventional deep-dive into the design philosophy and micro-interactions of GTA VI, analyzing how attention to tactile, physical feedback creates immersive player experiences\u2014lessons applicable across interactive product design.",
+    "read_time": "7 min"
+  }
+]
