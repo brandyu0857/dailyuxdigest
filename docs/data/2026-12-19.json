@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Top 10 UX Articles of 2026",
+    "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "source": "NN/g",
+    "description": "A curated roundup of the year's most impactful UX articles from Nielsen Norman Group, offering a comprehensive snapshot of major trends and insights that shaped the field in 2026. Perfect reference for staying current with critical UX thinking.",
+    "read_time": "12 min",
+    "featured": true
+  },
+  {
+    "title": "DOJ's ADA Title II web accessibility rule explained",
+    "url": "https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A comprehensive breakdown of the DOJ's new ADA Title II web accessibility ruling, including compliance deadlines and exemptions that every UX professional needs to understand. This regulatory guidance directly impacts design decisions and product timelines for organizations serving the public.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "OpenAI Skydive: The Good, the Bad, and the Ugly",
+    "url": "https://uxplanet.org/openai-skydive-the-good-the-bad-and-the-ugly-f014d24a1637?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet",
+    "description": "A critical analysis of OpenAI's new Skydive AI agent that can control your computer, examining both the capabilities and significant UX/safety implications of autonomous agent design. Essential reading for understanding how desktop AI agents are reshaping user interaction patterns.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Tips for Writing Clearly and Simply",
+    "url": "https://webaim.org/blog/tips-for-writing-clearly-and-simple/",
+    "source": "WebAIM",
+    "description": "Practical guidance on crafting accessible, clear microcopy that serves both usability and accessibility goals. This foundational skill improves user experience for everyone while ensuring compliance with accessibility standards.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "How to Avoid the Vibe-Coded Design Look When Building with Claude",
+    "url": "https://uxplanet.org/how-to-avoid-the-vibe-coded-design-look-when-building-with-claude-a7f05ebdaf0d?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet",
+    "description": "Actionable strategies for maintaining design quality and originality when using AI coding assistants like Claude, addressing the common pitfall of generic, AI-generated interfaces. Directly relevant for designers and developers leveraging AI tools in their workflow.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "The safe AI choice means paying a premium to fall behind",
+    "url": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A thought-provoking analysis of how risk-averse AI adoption strategies can paradoxically disadvantage companies financially and competitively. Challenges product and design leaders to rethink their approach to emerging AI technologies.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "HeyGen Identity Vault",
+    "url": "https://www.producthunt.com/products/heygen",
+    "source": "Product Hunt",
+    "description": "A new product designed to protect personal likeness from unauthorized AI avatar creation, addressing emerging privacy and consent concerns in the AI era. Signals growing market demand for identity protection as deepfake and synthetic media technology proliferates.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "The 'jigglenomics' of GTA VI",
+    "url": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "An insightful exploration of the physics simulation and animation details in GTA VI that demonstrate how micro-level design choices create immersion and authenticity in interactive experiences. Offers valuable lessons in attention to detail for game and product designers.",
+    "read_time": "8 min"
+  }
+]
