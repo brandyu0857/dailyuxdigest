@@ -1,0 +1,59 @@
+[
+  {
+    "title": "5 Things AI-Written Project Briefs Get Wrong (and What We Learned From 100+ Requests)",
+    "url": "https://dribbble.com/stories/2026/12/18/5-things-ai-written-project-briefs-get-wrong-and-what-we-learned-from-100-requests",
+    "source": "Dribbble",
+    "description": "Based on analysis of 100+ real project briefs, this guide identifies critical gaps in AI-generated briefs and offers practical solutions for designers and PMs. Reveals why human oversight remains essential in the design handoff process.",
+    "read_time": "7 min",
+    "featured": true
+  },
+  {
+    "title": "The rules we cite but never read",
+    "url": "https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A critical examination of design principles we repeatedly reference without actually validating their origins or effectiveness. This thought-provoking essay challenges designers to question conventional wisdom and test assumptions rooted in unverified historical precedents.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "How to lose a streak of loyal users",
+    "url": "https://sidebar.io/out/50259?ref=rss",
+    "source": "Sidebar",
+    "description": "An analysis of how Duolingo's AI-driven feature expansions risk alienating core users who valued the product's simplicity and consistency. This case study reveals the tension between AI innovation and product identity maintenance.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Tips for Writing Clearly and Simply",
+    "url": "https://webaim.org/blog/tips-for-writing-clearly-and-simple/",
+    "source": "WebAIM",
+    "description": "A practical guide on accessible copywriting that benefits both users with cognitive disabilities and general audiences alike. Essential reading for anyone responsible for digital content who wants to improve clarity and inclusivity.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "Does accessibility reduce the cost of AI?",
+    "url": "https://sidebar.io/out/50255?ref=rss",
+    "source": "Sidebar",
+    "description": "A data-driven examination of the often-cited claim that accessible design reduces AI development costs, revealing the nuanced reality behind this popular narrative. Important for stakeholders making business cases for inclusive design.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "AI won't tell you what you need to hear",
+    "url": "https://sidebar.io/out/50250?ref=rss",
+    "source": "Sidebar",
+    "description": "A compelling argument for why human researchers and strategists remain irreplaceable in product development, even as AI tools proliferate. Highlights the critical role of human judgment in challenging assumptions and discovering unexpected insights.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Why Great E-commerce UX Starts Before the Checkout",
+    "url": "https://dribbble.com/stories/2026/12/18/why-great-e-commerce-ux-starts-before-the-checkout",
+    "source": "Dribbble",
+    "description": "A strategic exploration of how the entire customer journey\u2014discovery, browsing, and product exploration\u2014fundamentally impacts conversion rates, not just the checkout flow. Challenges designers to think holistically about e-commerce experience design.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Evidence from scaling agents at Anthropic",
+    "url": "https://sidebar.io/out/50252?ref=rss",
+    "source": "Sidebar",
+    "description": "An insider look at eight months of AI agent deployment in real-world research workflows, revealing what actually works when scaling teams of autonomous agents. Provides grounded insights into the near-term reality of agent-assisted knowledge work.",
+    "read_time": "7 min"
+  }
+]
