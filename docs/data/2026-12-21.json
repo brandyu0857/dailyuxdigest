@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Anthropic Just Shipped 5 MASSIVE Claude Features",
+    "url": "https://uxplanet.org/anthropic-just-shipped-5-massive-claude-features-3351ea79c77b?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet",
+    "description": "Anthropic's latest Claude release brings significant capability upgrades that expand what's possible for AI-assisted design and product workflows. Understanding these new features helps designers and PMs leverage cutting-edge AI tools more effectively.",
+    "read_time": "5 min",
+    "featured": true
+  },
+  {
+    "title": "Speech is the next major frontier for UX and design",
+    "url": "https://uxdesign.cc/speech-is-the-next-major-frontier-for-ux-and-design-4fd277226e94?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "As conversational AI becomes mainstream, the design paradigm is shifting from touch-based interfaces to voice-first interactions. This exploration of speech as a primary UX channel reveals new challenges and opportunities for designers to rethink information architecture, feedback mechanisms, and accessibility.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "How to engineer brand visual design",
+    "url": "https://uxdesign.cc/how-to-engineer-brand-visual-design-28827d8fbff5?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "Modern brand systems are moving beyond static guidelines toward generative engines that empower teams to create on-brand variations at scale. This approach to 'engineered' branding democratizes design while maintaining consistency and coherence.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Learning depth",
+    "url": "https://sidebar.io/out/50260?ref=rss",
+    "source": "Sidebar",
+    "description": "This framework presents an L0-L3 scale for measuring how profoundly product teams' worldviews evolve through experience, and identifies how tools and processes can either accelerate or cap organizational learning. Essential reading for understanding team maturity and product thinking.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "What we want from work in 2026",
+    "url": "https://sidebar.io/out/50261?ref=rss",
+    "source": "Sidebar",
+    "description": "New research reveals critical insights about designer and PM satisfaction: 42% are unsatisfied, 40% are burnt out, and meaningful work matters most. This data-driven look at workplace priorities should inform how leaders structure teams and opportunities.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "Human in the loop, GTA VI, Your idea sucks",
+    "url": "https://uxdesign.cc/human-in-the-loop-gta-vi-your-idea-sucks-8583397916e3?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "This thoughtful essay examines the concept of 'human-in-the-loop' AI oversight and identifies a critical weak point: humans often aren't equipped to effectively validate AI outputs at scale. A sobering reality check for designers building AI-assisted products.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "Cape",
+    "url": "https://www.producthunt.com/products/cape-2",
+    "source": "Product Hunt",
+    "description": "Cape introduces a visual canvas designed for collaborative design between AI agents and humans, addressing a growing need for tools that bridge human creativity with machine efficiency. This represents an emerging category in human-AI collaboration platforms.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "AI Brand Identity: How We Built a Brand for Hollywood's AI Pioneer That Works Without the Logo",
+    "url": "https://dribbble.com/stories/2026/12/18/ai-brand-identity-how-we-built-a-brand-for-hollywoods-ai-pioneer-that-works-without-the-logo",
+    "source": "Courtside",
+    "description": "This case study explores innovative approaches to brand identity in the AI era, demonstrating how brands can maintain recognition and meaning beyond traditional logo-centric systems. A forward-thinking example of adaptive branding in emerging industries.",
+    "read_time": "6 min"
+  }
+]
