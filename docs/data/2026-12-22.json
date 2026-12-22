@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Claude Opus 5.6 and Sonnet 5.6",
+    "url": "https://www.producthunt.com/products/claude",
+    "source": "Product Hunt",
+    "description": "Anthropic's latest Claude models represent significant improvements in code generation, design tasks, and 3D model creation\u2014directly impacting how designers and developers can leverage AI in their workflows. This marks a major capability jump for practical UX and product work.",
+    "read_time": "3 min",
+    "featured": true
+  },
+  {
+    "title": "Why fashion designers sketch in fabric, not pixels",
+    "url": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "This essay explores how the medium of prototyping fundamentally shapes the solutions designers can imagine, drawing parallels between fashion's tactile draping process and digital product design. It offers a critical perspective on why designers should reconsider their tools and processes to unlock better creative outcomes.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "AI can't see (yet)",
+    "url": "https://sidebar.io/out/50267?ref=rss",
+    "source": "Sidebar",
+    "description": "This thought-provoking piece distinguishes between image description and actual visual understanding in LLMs, explaining why AI excels at abstract reasoning but fails at design tasks. It's essential reading for understanding the current limitations of AI tools in creative work.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "Ego, not AI, will be the downfall of the designer",
+    "url": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A provocative essay examining how the design profession's resistance to AI stems from ego rather than legitimate concerns about capabilities. It challenges designers to rethink their value proposition in an AI-augmented future.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Microinteraction examples in CSS & JS",
+    "url": "https://sidebar.io/out/50266?ref=rss",
+    "source": "Sidebar",
+    "description": "A practical resource featuring live demos and copyable code for implementing polished microinteractions with timing notes and accessibility considerations. Perfect for designers and developers looking to enhance UI with thoughtful, accessible motion.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Claude Projects 2.0: 6 Limitations You Need to Know",
+    "url": "https://uxplanet.org/claude-projects-2-0-6-limitations-you-need-to-know-8bfafda32f68?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet",
+    "description": "A practical guide to Claude's revamped Projects feature that goes beyond surface features to highlight real constraints designers and product managers should understand. Essential for teams integrating Claude into their design and development workflows.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "My new job is figuring out my new job",
+    "url": "https://sidebar.io/out/50264?ref=rss",
+    "source": "Sidebar",
+    "description": "An insightful exploration of how software engineers can effectively leverage AI for speed and control, addressing the broader question of role transformation in an AI-augmented workplace. Highly relevant for tech professionals navigating career shifts.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "How to innovate?",
+    "url": "https://sidebar.io/out/50265?ref=rss",
+    "source": "Sidebar",
+    "description": "A foundational essay on innovation methodology that cuts through hype to offer practical thinking for designers and product leaders. Timely context for evaluating which new tools and trends actually drive meaningful innovation.",
+    "read_time": "5 min"
+  }
+]
