@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Designing AI Recommendations Users Can Own",
+    "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+    "source": "Smashing Magazine",
+    "description": "This article introduces a five-question diagnostic for designing AI recommendation interfaces that empower users with agency and informed decision-making. Essential reading for product designers working on AI-driven features who want to build trust through transparency.",
+    "read_time": "6 min",
+    "featured": true
+  },
+  {
+    "title": "Heron: Designing in the Language of People Who Read Drawings",
+    "url": "https://www.awwwards.com/heron-designing-in-the-language-of-people-who-read-drawings.html",
+    "source": "Awwwards",
+    "description": "Bearplus shares the design process behind Heron, an AI agent purpose-built for architects that speaks the visual language of its users. This case study offers valuable insights into designing AI products for specialized professional domains and the importance of domain-specific UX.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "We are entering the software singularity",
+    "url": "https://sidebar.io/out/50270?ref=rss",
+    "source": "Sidebar",
+    "description": "Boris Cherny argues that software development is fundamentally transforming as AI moves from coding to prompting, with building timelines now shorter than planning cycles. This thought-provoking essay reframes how designers and product teams should approach their workflow and planning processes.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "Every blocker is a tool you haven't built yet",
+    "url": "https://sidebar.io/out/50274?ref=rss",
+    "source": "Sidebar",
+    "description": "This piece argues that designers need their own micro-tools to get details right, beyond what AI-assisted planning provides. It's a practical reminder that design execution excellence requires more than big-picture thinking.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "A universe for agents",
+    "url": "https://sidebar.io/out/50272?ref=rss",
+    "source": "Sidebar",
+    "description": "Exploring a self-modifying browser canvas where AI agents collaborate to build tools and reshape interfaces in real-time, this represents a glimpse into the future of human-AI collaborative design. It challenges conventional assumptions about how interfaces should be built and maintained.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Opus 5.6 for UI Design",
+    "url": "https://uxplanet.org/opus-5-6-for-ui-design-36c8bbf8a13b?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet",
+    "description": "Anthropic's new state-of-the-art Opus 5.6 model is generating buzz among product designers for UI work, signaling a step-change in AI capabilities for design applications. This article explores how the latest model advances impact design workflows.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "EV Charging Brand Design: How We Helped Make ChargePoint the Default Choice",
+    "url": "https://dribbble.com/stories/2026/12/22/ev-charging-brand-design-how-we-helped-make-chargepoint-the-default-choice",
+    "source": "Dribbble",
+    "description": "A deep dive into how strategic brand design elevated ChargePoint's market position in the competitive EV charging landscape. This case study demonstrates the tangible business impact of thoughtful design strategy in emerging markets.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "How to Get the Most Out of Opus 5.6",
+    "url": "https://uxplanet.org/how-to-get-the-most-out-of-opus-5-6-a482a1d8a8ad?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet",
+    "description": "A practical guide to leveraging Anthropic's latest Claude model for design and product work, complete with actionable techniques for prompt engineering and workflow integration. Perfect for designers looking to maximize AI-assisted design capabilities.",
+    "read_time": "6 min"
+  }
+]
