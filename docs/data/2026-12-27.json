@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Top 10 UX Videos of 2026",
+    "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "source": "NN/g latest articles and announcements",
+    "description": "Nielsen Norman Group curates the most impactful UX videos from 2026, offering a visual recap of the year's key research and insights. Perfect for staying current with the most-watched and influential UX content from industry leaders.",
+    "read_time": "7 min",
+    "featured": true
+  },
+  {
+    "title": "2027 \u2013 The Year of the Product Model",
+    "url": "https://www.svpg.com/2027-the-year-of-the-product-model/",
+    "source": "Silicon Valley Product Group",
+    "description": "Marty Cagan makes a bold prediction about how product organizations will evolve in 2027, examining shifts in methodology and team structure. This forward-looking analysis offers strategic insights for product leaders planning their roadmaps and organizational changes for the year ahead.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "A product manager's 24 reflections on 2026",
+    "url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "A product manager shares personal reflections on 2026, touching on themes like agentic AI, engineering trust, and the evolving PM role in an AI-driven landscape. These candid insights provide valuable perspective on major trends reshaping product development this year.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Human-led is a losing brand",
+    "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "This provocative essay challenges the 'human-led' positioning in design and product, arguing that competitive advantage now comes from expertise and polish rather than relying on human-centric branding. A must-read for designers grappling with AI and automation's impact on their craft.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "I Tested Opus 5.6 at Every Effort Level for UI Design",
+    "url": "https://uxplanet.org/i-tested-opus-5-6-at-every-effort-level-for-ui-design-a59e602f76a4?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet - Medium",
+    "description": "A comprehensive hands-on evaluation of Claude Opus 5.6's capabilities for UI design across different input effort levels, revealing practical insights about AI's role in design workflows. Essential reading for designers exploring AI tools and understanding their actual performance.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Good enough for whom?",
+    "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "A reflective piece on how 'good enough' is contextual\u2014measured by designers against their constraints, but by users against their alternatives. This philosophical take challenges common design assumptions and offers a fresh perspective on quality standards.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "Reverse API Engineer",
+    "url": "https://www.producthunt.com/products/reverse-api-engineer",
+    "source": "Product Hunt",
+    "description": "A clever tool that transforms websites into typed API clients, eliminating manual API documentation work and accelerating integration development. This solves a real pain point for developers and represents meaningful productivity gains in the API-first development workflow.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "ElevenLabs Voice Design v4",
+    "url": "https://www.producthunt.com/products/elevenlabs-academy",
+    "source": "Product Hunt",
+    "description": "ElevenLabs' latest voice generation update enables creating realistic AI voices from simple text descriptions, lowering the barrier to voice design for products and content creators. A significant product update that expands accessibility to quality voice synthesis.",
+    "read_time": "3 min"
+  }
+]
