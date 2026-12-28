@@ -1,0 +1,59 @@
+[
+  {
+    "title": "2027 \u2013 The Year of the Product Model",
+    "url": "https://www.svpg.com/year-of-the-product-model/",
+    "source": "Silicon Valley Product Group",
+    "description": "A forward-looking analysis from industry veterans predicting a major shift in how organizations structure product development in 2027. Provides strategic insights for product leaders planning organizational changes and investment priorities.",
+    "read_time": "7 min",
+    "featured": true
+  },
+  {
+    "title": "The danger of delegating UX research synthesis to AI",
+    "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "This critical essay explores how AI-generated research summaries, even when factually accurate, can mislead product teams by oversimplifying complex evidence and obscuring important nuances. Essential reading for anyone relying on AI to process user research data.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Stop Using Claude Like It's 2026",
+    "url": "https://uxplanet.org/stop-using-claude-like-its-2026-7b2f0bcd1f5c?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet - Medium",
+    "description": "A timely reflection on evolving AI usage patterns and best practices as the technology matures, encouraging designers to level up their AI workflows and interactions. Practical guidance for staying current with AI capabilities in 2027.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "ElevenLabs Voice Design v4",
+    "url": "https://www.producthunt.com/products/elevenlabs",
+    "source": "Product Hunt",
+    "description": "A significant update to voice synthesis technology that enables realistic AI voices from simple text descriptions, lowering the barrier to voice design for UX professionals. This advancement has implications for accessibility, conversational interfaces, and audio branding.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Willow Notetaker for iOS",
+    "url": "https://www.producthunt.com/products/willow-voice",
+    "source": "Product Hunt",
+    "description": "A new voice-first note-taking app addressing the gap between meeting capture and actionable notes, potentially changing how design teams document research and decisions. Relevant for mobile-first workflows and asynchronous collaboration.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Google Stitch Skills",
+    "url": "https://www.producthunt.com/products/stitch-by-google",
+    "source": "Product Hunt",
+    "description": "Google's expansion of AI coding agents to include workflow integration capabilities represents a major step toward autonomous development assistance. Important for understanding how design systems and development tooling are converging.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "visiongrep",
+    "url": "https://www.producthunt.com/products/visiongrep",
+    "source": "Product Hunt",
+    "description": "A novel tool enabling visual search across image datasets built specifically for AI agents, opening new possibilities for design asset management and AI-assisted design workflows. Could transform how design systems and component libraries are organized.",
+    "read_time": "2 min"
+  },
+  {
+    "title": "My favorite design in the Japanese New Year",
+    "url": "https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "A culturally-grounded design analysis that challenges conventional UX wisdom by exploring how Japanese design principles can inspire more thoughtful, context-aware design decisions. Provides valuable perspective on design thinking beyond Western frameworks.",
+    "read_time": "4 min"
+  }
+]
