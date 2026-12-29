@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+    "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+    "source": "Smashing Magazine",
+    "description": "A candid exploration of the strengths and limitations of both manual and automated accessibility testing approaches. This practical guide reveals real-world failures and helps designers and developers understand when and how to use each method effectively to create truly accessible products.",
+    "read_time": "7 min",
+    "featured": true
+  },
+  {
+    "title": "Decoding the future: the evolution of human experience",
+    "url": "https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A forward-thinking essay exploring how ubiquitous intelligence and AI reshape human experience, creativity, and imagination. This thought-provoking piece challenges designers to rethink the future of interaction and what it means to create for a world where intelligence is everywhere.",
+    "read_time": "9 min"
+  },
+  {
+    "title": "I wrote my own AI syllabus. Here's what the second half taught me.",
+    "url": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A reflective learning journey documenting how a designer self-taught AI through structured study, with lessons on evals and live demos that reveal deeper insights into AI capabilities and education. Perfect for UX professionals looking to build AI literacy in a methodical way.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "10 Plugins That Will 10x Your Claude",
+    "url": "https://uxplanet.org/10-plugins-that-will-10x-your-claude-b6003a31b6f6?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet",
+    "description": "A practical roundup of essential Claude plugins that extend the AI model's capabilities for designers and product professionals. This guide helps you leverage Claude more effectively in your workflow with concrete tool recommendations.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Nuko",
+    "url": "https://www.producthunt.com/products/nuko",
+    "source": "Product Hunt",
+    "description": "An AI-friendly, browser-based motion design tool that democratizes animation creation for designers without deep technical expertise. This launch represents a significant shift in how designers can leverage AI to accelerate the motion design workflow.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "NVIDIA Open Computer Agent (NOCA)",
+    "url": "https://www.producthunt.com/products/nvidia",
+    "source": "Product Hunt",
+    "description": "An open-source AI agent enabling secure computer automation, marking a major milestone in autonomous AI agents for enterprise and development environments. This tool is essential for teams exploring AI-driven automation and workflow optimization.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "Stint Browser",
+    "url": "https://www.producthunt.com/products/stint",
+    "source": "Product Hunt",
+    "description": "A headless browser written in Rust designed for scripts, crawlers, and AI agents, offering performance and reliability for automation-heavy workflows. This developer-focused tool is crucial for teams building AI agents and automated testing infrastructure.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Dinghy Chat",
+    "url": "https://www.producthunt.com/products/dinghy-2",
+    "source": "Product Hunt",
+    "description": "An open-source alternative to popular chat platforms like Crisp and Intercom that gives teams control over their customer communication infrastructure. This launch appeals to privacy-conscious organizations and those seeking cost-effective customer support solutions.",
+    "read_time": "3 min"
+  }
+]
