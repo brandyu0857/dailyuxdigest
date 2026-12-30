@@ -1,0 +1,59 @@
+[
+  {
+    "title": "One of your most valuable design skills is explaining what you rejected",
+    "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "This essay explores why articulating design decisions you've eliminated is just as important as the ones you've chosen. It's a critical skill for communicating design rationale to stakeholders and building team alignment around strategic choices.",
+    "read_time": "6 min",
+    "featured": true
+  },
+  {
+    "title": "Ideogram Canvas",
+    "url": "https://www.producthunt.com/products/ideogram",
+    "source": "Product Hunt",
+    "description": "Ideogram Canvas enables designers to build reusable AI workflows for image, video, and 3D generation, significantly expanding the toolkit for creative professionals. This addresses a major gap in automating repetitive generative tasks across multiple media formats.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "GitHub Copilot Automations for JetBrains",
+    "url": "https://www.producthunt.com/products/github-copilot",
+    "source": "Product Hunt",
+    "description": "This feature allows developers to schedule recurring AI coding tasks directly in JetBrains IDEs, automating routine development work. It's a practical advancement in AI-assisted development that could significantly improve developer productivity.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "8 Tips to Level Up Your Claude Designs",
+    "url": "https://uxplanet.org/8-tips-to-level-up-your-claude-designs-675e4c61710d?source=rss----819cc2aaeee0---4",
+    "source": "UX Planet",
+    "description": "This practical guide demonstrates how the latest Claude AI models can elevate design sophistication across various disciplines. It provides actionable techniques for designers looking to leverage advanced AI capabilities in their workflow.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Left on README",
+    "url": "https://www.producthunt.com/products/left-on-readme",
+    "source": "Product Hunt",
+    "description": "This tool provides visibility into how coding agents are treated and their associated costs, addressing a growing need for observability in AI-driven development. It's essential for teams scaling AI coding agents and managing operational expenses.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Outpost",
+    "url": "https://www.producthunt.com/products/outpost-7",
+    "source": "Product Hunt",
+    "description": "Outpost focuses on securing the machines and infrastructure that build software, a critical concern as AI agents increasingly participate in development pipelines. It addresses an emerging security gap in the AI-assisted development ecosystem.",
+    "read_time": "4 min"
+  },
+  {
+    "title": "TinyASR by Telegram",
+    "url": "https://www.producthunt.com/products/telegram-messenger",
+    "source": "Product Hunt",
+    "description": "This offline speech-to-text solution supports 75 languages at just ~35 MB per model, enabling privacy-first voice interaction without cloud dependencies. It's a significant accessibility and privacy advancement for global user bases.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "YapShelf",
+    "url": "https://www.producthunt.com/products/yapshelf",
+    "source": "Product Hunt",
+    "description": "YapShelf transforms existing AI chat conversations into a searchable, organized knowledge base, turning ephemeral AI interactions into persistent organizational assets. It addresses the challenge of knowledge retention and discovery in AI-heavy workflows.",
+    "read_time": "3 min"
+  }
+]
