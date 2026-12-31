@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Beyond the interface: how AI is rewriting UX",
+    "url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "This essay explores how AI is fundamentally shifting UX design from structure-based to intent-driven interactions, requiring designers to rethink UI components, patterns, and user expectations. Essential reading for understanding the emerging interaction paradigm that will define 2027 and beyond.",
+    "read_time": "8 min",
+    "featured": true
+  },
+  {
+    "title": "Designing for intentionality in the post-interface era",
+    "url": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A thought-provoking exploration of what designers should focus on when software becomes proactive rather than reactive, addressing how to create meaningful experiences when interfaces are no longer the primary interaction layer.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "The Rebranding Paradox: What Should Change and What Should Stay?",
+    "url": "https://dribbble.com/stories/2026/12/30/the-rebranding-paradox-what-should-change-and-what-should-stay",
+    "source": "Dribbble",
+    "description": "A practical guide to navigating the complex decisions in rebranding efforts, helping designers and leaders identify which visual and strategic elements deserve evolution versus which should remain anchored to brand equity.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Stem Fission by Meta",
+    "url": "https://www.producthunt.com/products/meta",
+    "source": "Product Hunt",
+    "description": "Meta's new audio splitting tool that separates songs into distinct vocal, drum, bass, and instrumental tracks represents a significant breakthrough in music AI and opens new creative possibilities for content creators and designers working with audio.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "ActionMeshV2 by Meta",
+    "url": "https://www.producthunt.com/products/meta",
+    "source": "Product Hunt",
+    "description": "This Meta innovation converts 2D video into 3D moving models, enabling new use cases for design prototyping, product visualization, and immersive content creation that could reshape how designers present and iterate on ideas.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Five delusional but intoxicatingly liberating goals to set in 2027",
+    "url": "https://uxdesign.cc/five-delusional-but-intoxicatingly-liberating-goals-to-set-in-2027-8404ca3e338e?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A refreshing perspective on setting ambitious yet unconventional goals for 2027 that balance career preservation with creative fulfillment, offering inspiration for designers and writers looking to maintain passion while navigating industry pressures.",
+    "read_time": "5 min"
+  },
+  {
+    "title": "Nobody knows anything",
+    "url": "https://uxdesign.cc/nobody-knows-anything-8e92c9f86b5d?source=rss----138adf9c44c---4",
+    "source": "UX Collective",
+    "description": "A critical retrospective on how 2026 forecasts failed across the board, exposing the confidence trap in predictive design and product thinking\u2014a sobering reminder for PMs and leaders to embrace uncertainty over false certainty.",
+    "read_time": "6 min"
+  },
+  {
+    "title": "Wislet",
+    "url": "https://www.producthunt.com/products/wislet",
+    "source": "Product Hunt",
+    "description": "An innovative weather app that transforms meteorological data into a living 3D island demonstrates how data visualization and interactive design can create emotional, delightful user experiences beyond traditional interfaces.",
+    "read_time": "2 min"
+  }
+]
