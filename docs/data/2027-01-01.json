@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Kelvin: Design Circuit Boards by Hand or by Prompt",
+    "url": "https://www.producthunt.com/products/kelvin-2",
+    "source": "Product Hunt",
+    "description": "Kelvin bridges the gap between traditional hardware design and AI-assisted workflows, allowing engineers to design circuit boards either manually or via natural language prompts. This dual-mode approach democratizes hardware design and demonstrates how AI can enhance rather than replace expert workflows.",
+    "read_time": "3 min",
+    "featured": true
+  },
+  {
+    "title": "Gems, games and guilt: my year of Duolingo",
+    "url": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "A UX designer provides a candid, year-long case study of Duolingo's design, examining how the app masterfully balances educational value with habit-forming gamification mechanics. This insider perspective reveals the psychological tensions between learning goals and engagement optimization\u2014essential reading for anyone designing products that rely on motivation and retention.",
+    "read_time": "8 min"
+  },
+  {
+    "title": "Xiaomi Robotics: One AI Model for 200+ Real-World Robot Tasks",
+    "url": "https://www.producthunt.com/products/xiaomi",
+    "source": "Product Hunt",
+    "description": "Xiaomi's new robotics platform demonstrates a major breakthrough in AI generalization, enabling a single model to handle 200+ distinct robotic tasks without task-specific training. This represents a significant leap forward in practical AI deployment and has broad implications for automation, manufacturing, and product design across industries.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "DoTell: An Endless Canvas Where AI Maps Out Your Ideas",
+    "url": "https://www.producthunt.com/products/dotell",
+    "source": "Product Hunt",
+    "description": "DoTell reimagines ideation and brainstorming by providing an infinite canvas where AI actively structures and expands your thoughts in real-time. This novel approach to AI-assisted creativity could transform how teams organize complex ideas and navigate the ideation process.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Skope: Give Your AI Agent Taste in Design",
+    "url": "https://www.producthunt.com/products/skope-4",
+    "source": "Product Hunt",
+    "description": "Skope solves a critical gap in AI automation by enabling agents to make design-aware decisions, not just functional ones. As AI agents become more prevalent in design workflows, teaching them aesthetic judgment is a crucial step toward more sophisticated automation.",
+    "read_time": "2 min"
+  },
+  {
+    "title": "Unsloth Creative Studio: Create Images, Video and Audio with Local AI",
+    "url": "https://www.producthunt.com/products/unsloth",
+    "source": "Product Hunt",
+    "description": "Unsloth brings generative media capabilities to local machines, allowing creators to generate images, video, and audio without cloud dependencies or subscription costs. This shift toward local AI is a significant privacy and economic win for independent creators and design teams.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "0security: Open Source AI Agents That Find and Fix Security Holes",
+    "url": "https://www.producthunt.com/products/0security",
+    "source": "Product Hunt",
+    "description": "0security automates security vulnerability detection and remediation using open-source AI agents, making enterprise-grade security accessible to all developers. This tool addresses a critical pain point in modern product development where security often lags behind feature velocity.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Blober.io: Move Files Between 25+ Clouds",
+    "url": "https://www.producthunt.com/products/blober-io",
+    "source": "Product Hunt",
+    "description": "Blober simplifies the fragmented cloud storage landscape by enabling seamless file transfer across 25+ cloud providers, including iCloud and Proton. For product teams managing files across multiple platforms, this reduces friction and eliminates vendor lock-in constraints.",
+    "read_time": "2 min"
+  }
+]
