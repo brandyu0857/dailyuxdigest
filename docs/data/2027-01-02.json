@@ -1,0 +1,59 @@
+[
+  {
+    "title": "UX Quiz: 2026 Year in Review",
+    "url": "https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "source": "NN/g latest articles and announcements",
+    "description": "Test your UX knowledge against Nielsen Norman Group's curated quiz featuring key findings and research from 2026. A great way to refresh your understanding of usability best practices and stay current with industry-leading insights.",
+    "read_time": "8 min",
+    "featured": true
+  },
+  {
+    "title": "Authenticity is nice until it becomes inconvenient",
+    "url": "https://uxdesign.cc/authenticity-is-nice-until-it-becomes-inconvenient-e970b829b8d3?source=rss----138adf9c44c---4",
+    "source": "UX Collective - Medium",
+    "description": "A thought-provoking essay exploring how designers and brands are increasingly embracing AI-generated and artificial solutions over authentic ones when convenience is at stake. This piece challenges the cultural obsession with authenticity and raises important questions about how UX professionals should navigate ethics in the age of AI.",
+    "read_time": "7 min"
+  },
+  {
+    "title": "Lusor",
+    "url": "https://www.producthunt.com/products/lusor",
+    "source": "Product Hunt \u2014 The best new products, every day",
+    "description": "An AI agent platform enabling automation directly on mobile devices by controlling real apps on iPhone and Android. This represents a significant shift in how AI agents interact with mobile ecosystems, opening new possibilities for cross-platform automation and user experience design.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Pastry",
+    "url": "https://www.producthunt.com/products/pastry-2",
+    "source": "Product Hunt \u2014 The best new products, every day",
+    "description": "A Mac design app that integrates directly with AI models like Claude and Cursor, enabling collaborative design between humans and AI. This signals an important evolution in design tooling where AI becomes an integrated design partner rather than a separate utility.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "Graphify",
+    "url": "https://www.producthunt.com/products/graphify-4",
+    "source": "Product Hunt \u2014 The best new products, every day",
+    "description": "A platform providing shared context for teams and AI coding agents to collaborate efficiently. This addresses a critical UX challenge in agent-based workflows: maintaining context and reducing miscommunication between human and AI team members.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "TypeKite",
+    "url": "https://www.producthunt.com/products/typekite",
+    "source": "Product Hunt \u2014 The best new products, every day",
+    "description": "An AI keyboard that requests user confirmation before making text edits, addressing a key UX concern about automation overreach. This thoughtful design pattern demonstrates how to implement AI assistance responsibly while maintaining user agency and control.",
+    "read_time": "2 min"
+  },
+  {
+    "title": "Autumn",
+    "url": "https://www.producthunt.com/products/autumn-5",
+    "source": "Product Hunt \u2014 The best new products, every day",
+    "description": "An open-source voice control alternative for Windows that emphasizes accessibility and local control. This project highlights the growing demand for privacy-conscious, user-controlled automation tools in an increasingly agent-driven landscape.",
+    "read_time": "3 min"
+  },
+  {
+    "title": "New Year, New Horizons (January 2027 Wallpapers Edition)",
+    "url": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+    "source": "Articles on Smashing Magazine \u2014 For Web Designers And Developers",
+    "description": "A curated collection of fresh desktop wallpapers and calendars for 2027 from the Smashing Magazine community. A timely, practical resource for designers looking to refresh their digital workspace as the year begins.",
+    "read_time": "4 min"
+  }
+]
